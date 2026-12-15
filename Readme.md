@@ -3,7 +3,7 @@
 A lightweight, fully browser-based Persian AI assistant that reads its responses aloud. 
 Built for Google Colab and Kaggle Notebooks with zero local setup....
 
-##  Features
+##  Features ...
 -  Text Input (Persian/any language)
 -  Local LLM (Qwen2.5-1.5B) — no API key
 -  Persian TTS via Meta MMS
