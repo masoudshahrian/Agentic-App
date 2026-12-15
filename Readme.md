@@ -1,7 +1,7 @@
 #  Persian Text-to-Speech Assistant
 
 A lightweight, fully browser-based Persian AI assistant that reads its responses aloud. 
-Built for Google Colab and Kaggle Notebooks with zero local setup.
+Built for Google Colab and Kaggle Notebooks with zero local setup....
 
 ##  Features
 -  Text Input (Persian/any language)
