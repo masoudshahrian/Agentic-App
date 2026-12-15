@@ -11,7 +11,7 @@ Built for Google Colab and Kaggle Notebooks with zero local setup....
 -  Single-cell execution
 -  CPU-first stable mode
 
-##  Architecture
+##  Architecture ...
 User  Types → Qwen 1.5B LLM → Persian TTS → Audio + Avatar
 
 ##  Quick Start
